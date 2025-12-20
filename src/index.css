@@ -1,0 +1,54 @@
+body {
+margin: 0;
+font-family:'Courier New', Courier, monospace;
+background-color: rgba(0, 0, 0, 0.164);
+}
+
+
+.navbar {
+position: fixed;
+top: 0;
+width: 100%;
+background: #222;
+color: #ffffff;
+padding: 10px 20px;
+display: flex;
+align-items: center;
+gap: 20px;
+}
+
+
+.navbar a {
+color: #ffffff;
+margin-right: 10px;
+text-decoration: none;
+}
+
+
+.avatar {
+width: 80px;
+height: 80px;
+border-radius: 50%;
+}
+
+
+.container {
+padding-top: 150px;
+}
+
+
+.card {
+max-width: 400px;
+margin: 40px auto;
+padding: 20px;
+border-radius: 8px;
+box-shadow: 0 0 10px rgba(0,0,0,0.1);
+text-align: center;
+}
+.card img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover; /* Isso impede que a foto fique esticada */
+  margin-bottom: 15px;
+}

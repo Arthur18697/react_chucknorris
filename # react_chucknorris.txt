@@ -1,0 +1,66 @@
+# react_chucknorris
+
+
+## Descrição do projeto
+Aplicação web desenvolvida em **React + Vite** como atividade prática da disciplina **Frontend Frameworks**.
+O projeto consome três APIs públicas diferentes, exibindo informações de forma organizada em uma SPA
+(Single Page Application), com navegação entre telas e menu superior fixo.
+
+
+---
+
+
+## Tecnologias utilizadas
+- React
+- Vite
+- JavaScript (ES6+)
+- React Router DOM
+- HTML5
+- CSS3
+- Git e GitHub
+
+
+---
+
+
+## APIs públicas utilizadas
+- **API de Avatar (Gato)**
+Endpoint: https://cataas.com/cat
+
+
+- **API de Informações do Navegador (CAgent)**
+Documentação: https://www.apicagent.com/#api-details
+
+
+- **API de Frases (Chuck Norris)**
+Endpoint: https://api.chucknorris.io/jokes/random
+
+
+---
+
+
+## Funcionalidades da aplicação
+- Menu superior fixo com avatar dinâmico
+- Tela de informações do navegador
+- Tela com frase aleatória do Chuck Norris
+- Tela Sobre com informações do desenvolvedor
+- Navegação entre telas sem recarregar a página
+
+
+---
+
+
+## Como executar o projeto localmente
+
+
+### Pré-requisitos
+- Node.js versão 20.19 ou superior
+- Git instalado
+
+
+### Passos
+```bash
+git clone https://github.com/SEU_USUARIO/react_chucknorris.git
+cd react_chucknorris
+npm install
+npm run dev
